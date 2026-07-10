@@ -39,12 +39,6 @@
         "url": "https://saakwa.com",
         "subtitle": "Founder & CTO, Saakwa",
         "text": "Building a logistics-powered laundry service for professionals in Lagos. Designed and implemented core tech architecture (React frontend, API integrations, real-time updates). Leading product vision, operations, and technical foundations"
-      },
-      {
-        "imgLink": "./images/founder/houseparry.jpg",
-        "url": "https://houseparry.com",
-        "subtitle": "Founder, HouseParry",
-        "text": "Event and party planning platform. Spearheaded platform UI/UX and technical rollout. Exploring scale strategies similar to Airbnb & Amazon’s marketplace model."
       }
     ]
   },
