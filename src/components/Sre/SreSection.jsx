@@ -50,7 +50,7 @@ const SreSection = ({ data }) => {
         <div className="container">
           <div className="row">
             {visibleItems.map((element) => (
-              <SingleSre data={element} key={element.id} getData={getData} />
+              <SingleSre data={element} key={element.title} getData={getData} />
             ))}
             <div className="col-lg-12 text-center">
               <div className="st-portfolio-btn">

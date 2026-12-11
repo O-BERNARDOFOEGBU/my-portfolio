@@ -13,7 +13,7 @@ const Founder = ({ data }) => {
         {founderItems.map((item) => {
           const { imgLink, url, subtitle, text } = item;
           return (
-            <div className="row" key={item.id}>
+            <div className="row" key={item.url}>
               <div className="col-lg-6">
                 <div className="st-founder-img-wrap">
                   <div
